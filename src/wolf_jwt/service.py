@@ -5,6 +5,7 @@ from dataclasses import dataclass
 from datetime import datetime, timedelta, timezone
 from wolf.app import Application
 from wolf.app.pluggability import Installable
+from .exceptions import InvalidSignature, ExpiredToken, InvalidToken
 
 
 logger = structlog.get_logger("wolf_jwt.service")
