@@ -12,13 +12,12 @@ requires-python = ">=3.11"
 classifiers = ["License :: OSI Approved :: MIT License"]
 dependencies = [
   "wolf",
-  "pyjwt",
+  "pyjwt[crypto]",
   "structlog",
 ]
 
 [project.optional-dependencies]
 test = [
-    'cryptography',
     'pytest',
     'webtest'
 ]
